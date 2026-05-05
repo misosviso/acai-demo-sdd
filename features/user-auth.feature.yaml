@@ -1,0 +1,15 @@
+# features/my-feature.feature.yaml
+feature:
+  name: user-auth
+  product: enterprise-api
+
+components:
+  LOGIN:
+    requirements:
+      1: Shows an email and password input
+      2: Includes a "Forgot Password" link
+      3: On success, navigates to the team overview
+
+constraints:
+   AUTH:
+      1: Does not leak information about existence or absence of a user's email
